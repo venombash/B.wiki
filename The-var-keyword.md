@@ -3,3 +3,5 @@ The next command will be the _var_ command. The _var_ command will create a vari
 _var **variable type** **variable name** **value**_
 
 IMPORTANT! Variables can only be one letter!
+
+If paired with rand **value** should not be added.
